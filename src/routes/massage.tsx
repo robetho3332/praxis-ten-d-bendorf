@@ -117,7 +117,7 @@ function MassagePage() {
               Im Unterschied zur reinen Wellness-Massage zielt die medizinische Massage gezielt auf Beschwerden im Bewegungsapparat: Muskelverspannungen, Triggerpunkte, Fehl­spannungen und chronische Schmerzen werden therapeutisch behandelt. Die Massage wirkt direkt auf Muskulatur, Bindegewebe und Faszien — und über die Reflex­zonen auch auf die inneren Organe.
             </p>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              In meiner Praxis kombiniere ich verschiedene Techniken: klassische Massage, Triggerpunkt-Behandlung, Bindegewebs­massage und manuelle Schmerz­therapie. Welche Methode bei dir zum Einsatz kommt, entscheide ich nach einer kurzen Anamnese — gemeinsam mit dir.
+              In meiner Praxis kombiniere ich verschiedene Techniken, um Schmerzen im Bewegungsapparat zu reduzieren: klassische Massage, Triggerpunkt-Behandlung, Dorn-Therapie, Schröpfen, Baunscheidt-Therapie, Blutegeltherapie, Reflexzonentherapie und manuelle Schmerz­therapie. Welche Methode bei dir zum Einsatz kommt, entscheide ich nach einer kurzen Anamnese, gemeinsam mit dir.
             </p>
           </div>
 
