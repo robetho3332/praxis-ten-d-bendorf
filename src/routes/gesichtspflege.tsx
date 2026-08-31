@@ -216,7 +216,7 @@ function GesichtspflegePage() {
             </h2>
             <div className="mt-3 h-0.5 w-12 bg-primary" />
             <p className="mt-6 text-muted-foreground leading-relaxed">
-              Die Praxis liegt in <strong className="text-foreground">Dübendorf</strong> an der Alten Gfennstrasse 86, gut erreichbar mit der Glattalbahn und dem Auto. Kundinnen und Kunden kommen regelmässig aus Dübendorf, <strong className="text-foreground">Volketswil</strong>, <strong className="text-foreground">Uster</strong>, <strong className="text-foreground">Schwerzenbach</strong>, Wallisellen, Wangen-Brüttisellen sowie aus der Stadt <strong className="text-foreground">Zürich</strong>.
+              Die Praxis liegt in <strong className="text-foreground">Dübendorf</strong> an der Alten Gfennstrasse 86, mit guter Anbindung an den öffentlichen Verkehr und gut zu erreichen mit dem Auto. Kundinnen und Kunden kommen regelmässig aus Dübendorf, <strong className="text-foreground">Volketswil</strong>, <strong className="text-foreground">Uster</strong>, <strong className="text-foreground">Schwerzenbach</strong>, Wallisellen, Wangen-Brüttisellen sowie aus der Stadt <strong className="text-foreground">Zürich</strong>.
             </p>
           </div>
         </div>
