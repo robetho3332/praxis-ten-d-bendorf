@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: "Was ist der Unterschied zwischen klassischer und medizinischer Massage?",
-    a: "Die klassische Massage löst Verspannungen und entspannt. Die medizinische Massage geht therapeutisch tiefer: sie behandelt gezielt Triggerpunkte, Bewegungseinschränkungen, Beschwerden des Bewegungsapparats und chronische Schmerzen — und wird über die Krankenkasse abgerechnet.",
+    a: "Die klassische Massage löst Verspannungen und entspannt. Die medizinische Massage geht therapeutisch tiefer, sie behandelt gezielt Triggerpunkte, Bewegungseinschränkungen, Beschwerden des Bewegungsapparats und chronische Schmerzen.",
   },
   {
     q: "Wie lange dauert eine Massage-Sitzung?",
