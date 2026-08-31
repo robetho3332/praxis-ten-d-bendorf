@@ -156,7 +156,7 @@ function SchroepfenPage() {
             </h2>
             <div className="mt-3 h-0.5 w-12 bg-primary" />
             <p className="mt-6 text-muted-foreground leading-relaxed">
-              Schröpfen wird als anerkannte Methode der Komplementär­medizin von den meisten Schweizer Zusatz­versicherungen rückerstattet (EMR ZSR <strong className="text-foreground">M100663</strong>). Die Praxis in <strong className="text-foreground">Dübendorf</strong> ist gut erreichbar aus Volketswil, Uster, Schwerzenbach, Wallisellen und der Stadt <strong className="text-foreground">Zürich</strong>.
+              Schröpfen wird als anerkannte Methode der Komplementär­medizin von den meisten Schweizer Zusatz­versicherungen rückerstattet (EMR ZSR <strong className="text-foreground">M100663</strong>). Die Praxis liegt in <strong className="text-foreground">Dübendorf</strong> an der Alten Gfennstrasse 86, mit guter Anbindung an den öffentlichen Verkehr und gut zu erreichen mit dem Auto. Patientinnen und Patienten kommen regelmässig aus Volketswil, Uster, Schwerzenbach, Wallisellen und der Stadt <strong className="text-foreground">Zürich</strong>.
             </p>
           </div>
         </div>
