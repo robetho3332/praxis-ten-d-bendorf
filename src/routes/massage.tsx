@@ -12,8 +12,8 @@ const faqs = [
     a: "Die klassische Massage löst Verspannungen und entspannt. Die medizinische Massage geht therapeutisch tiefer, sie behandelt gezielt Triggerpunkte, Bewegungseinschränkungen, Beschwerden des Bewegungsapparats und chronische Schmerzen.",
   },
   {
-    q: "Wie lange dauert eine Massage-Sitzung?",
-    a: "Eine Behandlung dauert in der Regel 60 Minuten. Erstgespräch und kurze Anamnese sind inklusive. Stundenansatz: CHF 147.00.",
+    q: "Wie lange dauert eine Sitzung?",
+    a: "Eine Behandlung dauert in der Regel 60-75 Minuten.",
   },
   {
     q: "Wie viele Termine brauche ich?",
