@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "Was ist ein Hormontest und wie funktioniert er?",
-    a: "Der Hormontest erfolgt in der Regel als Speicheltest, den du bequem zu Hause durchführst. Er misst freie, biologisch aktive Hormone wie Cortisol, Östrogen, Progesteron, Testosteron und DHEA über den Tagesverlauf. Die Proben werden ins Labor geschickt und liefern ein präzises Bild deines Hormonhaushalts.",
+    a: "Der Hormontest erfolgt in der Regel als Speicheltest, den du bequem zu Hause durchführst. Er misst freie, biologisch aktive Hormone wie Cortisol, Östrogen, Progesteron, Testosteron und DHEA. Die Proben werden ins Labor geschickt und liefern ein präzises Bild deines aktuellen Hormonhaushalts. Für die Untersuchung der Schilddrüsenhormone schicke ich dich direkt ins Labor nach Wallisellen für eine Blutabnahme.",
   },
   {
     q: "Was macht ein Hormoncoach oder Hormonspezialist?",
