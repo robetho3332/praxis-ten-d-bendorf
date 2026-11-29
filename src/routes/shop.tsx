@@ -42,7 +42,7 @@ export const Route = createFileRoute("/shop")({
   component: ShopPage,
   errorComponent: ({ error }) => (
     <div className="section-padding text-center">
-      <p className="text-destructive">Produkte konnten nicht geladen werden: {error.message}</p>
+      <p className="text-destructive">Produkte konnten nicht geladen werden: {error instanceof Error ? error.message : String(error)}</p>
     </div>
   ),
 });

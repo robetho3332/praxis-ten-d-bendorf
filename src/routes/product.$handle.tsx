@@ -53,7 +53,7 @@ export const Route = createFileRoute("/product/$handle")({
     const router = useRouter();
     return (
       <div className="section-padding text-center">
-        <p className="text-destructive mb-4">Fehler: {error.message}</p>
+        <p className="text-destructive mb-4">Fehler: {error instanceof Error ? error.message : String(error)}</p>
         <Button
           onClick={() => {
             reset();
