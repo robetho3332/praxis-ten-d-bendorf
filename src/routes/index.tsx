@@ -479,6 +479,11 @@ function HomePage() {
             <div className="flex justify-center mb-4">
               <img src={biogenaLogo.url} alt="Biogena" className="h-20 object-contain" />
             </div>
+            <p className="text-muted-foreground leading-relaxed text-center">
+              Schaue auf{" "}
+              <a href="https://biogena.com/de-ch?afid=AD1820828" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">https://biogena.com/de-ch</a>{" "}
+              was du möchtest und sende mir die Liste per WhatsApp, Mail oder bestelle direkt selber.
+            </p>
           </div>
 
           {/* Zimmerli */}
