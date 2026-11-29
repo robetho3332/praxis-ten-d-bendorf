@@ -9,56 +9,21 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ShopRouteImport } from './routes/shop'
-import { Route as SchroepfenRouteImport } from './routes/schroepfen'
-import { Route as MassageRouteImport } from './routes/massage'
-import { Route as ImpressumRouteImport } from './routes/impressum'
-import { Route as HormonberatungRouteImport } from './routes/hormonberatung'
-import { Route as GesichtspflegeRouteImport } from './routes/gesichtspflege'
-import { Route as ErnaehrungsberatungRouteImport } from './routes/ernaehrungsberatung'
-import { Route as DatenschutzRouteImport } from './routes/datenschutz'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DatenschutzRouteImport } from './routes/datenschutz'
+import { Route as ErnaehrungsberatungRouteImport } from './routes/ernaehrungsberatung'
+import { Route as GesichtspflegeRouteImport } from './routes/gesichtspflege'
+import { Route as HormonberatungRouteImport } from './routes/hormonberatung'
+import { Route as ImpressumRouteImport } from './routes/impressum'
+import { Route as MassageRouteImport } from './routes/massage'
+import { Route as SchroepfenRouteImport } from './routes/schroepfen'
+import { Route as ShopRouteImport } from './routes/shop'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ProductHandleRouteImport } from './routes/product.$handle'
 
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ShopRoute = ShopRouteImport.update({
-  id: '/shop',
-  path: '/shop',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SchroepfenRoute = SchroepfenRouteImport.update({
-  id: '/schroepfen',
-  path: '/schroepfen',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MassageRoute = MassageRouteImport.update({
-  id: '/massage',
-  path: '/massage',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ImpressumRoute = ImpressumRouteImport.update({
-  id: '/impressum',
-  path: '/impressum',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HormonberatungRoute = HormonberatungRouteImport.update({
-  id: '/hormonberatung',
-  path: '/hormonberatung',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GesichtspflegeRoute = GesichtspflegeRouteImport.update({
-  id: '/gesichtspflege',
-  path: '/gesichtspflege',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ErnaehrungsberatungRoute = ErnaehrungsberatungRouteImport.update({
-  id: '/ernaehrungsberatung',
-  path: '/ernaehrungsberatung',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DatenschutzRoute = DatenschutzRouteImport.update({
@@ -66,9 +31,44 @@ const DatenschutzRoute = DatenschutzRouteImport.update({
   path: '/datenschutz',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ErnaehrungsberatungRoute = ErnaehrungsberatungRouteImport.update({
+  id: '/ernaehrungsberatung',
+  path: '/ernaehrungsberatung',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GesichtspflegeRoute = GesichtspflegeRouteImport.update({
+  id: '/gesichtspflege',
+  path: '/gesichtspflege',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HormonberatungRoute = HormonberatungRouteImport.update({
+  id: '/hormonberatung',
+  path: '/hormonberatung',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImpressumRoute = ImpressumRouteImport.update({
+  id: '/impressum',
+  path: '/impressum',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MassageRoute = MassageRouteImport.update({
+  id: '/massage',
+  path: '/massage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SchroepfenRoute = SchroepfenRouteImport.update({
+  id: '/schroepfen',
+  path: '/schroepfen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopRoute = ShopRouteImport.update({
+  id: '/shop',
+  path: '/shop',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProductHandleRoute = ProductHandleRouteImport.update({
@@ -175,60 +175,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/shop': {
-      id: '/shop'
-      path: '/shop'
-      fullPath: '/shop'
-      preLoaderRoute: typeof ShopRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/schroepfen': {
-      id: '/schroepfen'
-      path: '/schroepfen'
-      fullPath: '/schroepfen'
-      preLoaderRoute: typeof SchroepfenRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/massage': {
-      id: '/massage'
-      path: '/massage'
-      fullPath: '/massage'
-      preLoaderRoute: typeof MassageRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/impressum': {
-      id: '/impressum'
-      path: '/impressum'
-      fullPath: '/impressum'
-      preLoaderRoute: typeof ImpressumRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/hormonberatung': {
-      id: '/hormonberatung'
-      path: '/hormonberatung'
-      fullPath: '/hormonberatung'
-      preLoaderRoute: typeof HormonberatungRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/gesichtspflege': {
-      id: '/gesichtspflege'
-      path: '/gesichtspflege'
-      fullPath: '/gesichtspflege'
-      preLoaderRoute: typeof GesichtspflegeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ernaehrungsberatung': {
-      id: '/ernaehrungsberatung'
-      path: '/ernaehrungsberatung'
-      fullPath: '/ernaehrungsberatung'
-      preLoaderRoute: typeof ErnaehrungsberatungRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/datenschutz': {
@@ -238,11 +189,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DatenschutzRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/ernaehrungsberatung': {
+      id: '/ernaehrungsberatung'
+      path: '/ernaehrungsberatung'
+      fullPath: '/ernaehrungsberatung'
+      preLoaderRoute: typeof ErnaehrungsberatungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gesichtspflege': {
+      id: '/gesichtspflege'
+      path: '/gesichtspflege'
+      fullPath: '/gesichtspflege'
+      preLoaderRoute: typeof GesichtspflegeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hormonberatung': {
+      id: '/hormonberatung'
+      path: '/hormonberatung'
+      fullPath: '/hormonberatung'
+      preLoaderRoute: typeof HormonberatungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/impressum': {
+      id: '/impressum'
+      path: '/impressum'
+      fullPath: '/impressum'
+      preLoaderRoute: typeof ImpressumRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/massage': {
+      id: '/massage'
+      path: '/massage'
+      fullPath: '/massage'
+      preLoaderRoute: typeof MassageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/schroepfen': {
+      id: '/schroepfen'
+      path: '/schroepfen'
+      fullPath: '/schroepfen'
+      preLoaderRoute: typeof SchroepfenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop': {
+      id: '/shop'
+      path: '/shop'
+      fullPath: '/shop'
+      preLoaderRoute: typeof ShopRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/product/$handle': {

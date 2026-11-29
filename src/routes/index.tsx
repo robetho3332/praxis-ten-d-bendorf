@@ -23,6 +23,7 @@ import gesichtspflegeBg from "@/assets/gesichtspflege-bg.jpg";
 import farfallaLogo from "@/assets/logos/farfalla.png";
 import kingnatureLogo from "@/assets/logos/kingnature.png";
 import sundayLogo from "@/assets/logos/sunday.png";
+import biogenaLogo from "@/assets/logos/biogena.png.asset.json";
 import zimmerliLogo from "@/assets/logos/zimmerli.jpg";
 import mrsfluryLogo from "@/assets/logos/mrsflury.png";
 import omnibioticLogo from "@/assets/logos/omnibiotic.png";
@@ -471,6 +472,13 @@ function HomePage() {
             <p className="text-muted-foreground leading-relaxed text-center mt-2">
               Möchtest du direkt bestellen, gebe ich dir auf Anfrage einen Rabatt Code für deine ERSTE Bestellung.
             </p>
+          </div>
+
+          {/* Biogena */}
+          <div className="mb-12">
+            <div className="flex justify-center mb-4">
+              <img src={biogenaLogo.url} alt="Biogena" className="h-20 object-contain" />
+            </div>
           </div>
 
           {/* Zimmerli */}
